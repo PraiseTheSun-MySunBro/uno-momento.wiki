@@ -26,5 +26,5 @@
 * Structure of the project was exactly define
 * MVP model using
 ### Negative aspects
-* Not all tasks for I Iteration was completed
+* Not all tasks for I Iteration were completed
 * Bad optimization of work, wasted a lot of times (lack of deadlines for tasks)
