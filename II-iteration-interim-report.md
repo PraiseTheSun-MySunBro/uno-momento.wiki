@@ -1,12 +1,10 @@
 ## User story
 * As a *user*, I want sign in to my account or register a new one.
 * As a *user*, I want see my profile settings.
+* As a *user*, I want to see my picked, offered theses in workplace.
 * As a *student*, I want to offer theses to the curators.
-* As a *student*, .
-* As a *student*, .
-* As a *student*, .
 * As a *curator*, I want to offer theses to the students.
-* As a *curator*, .
+
 
 ### Tasks
 * Integration of vue-auth and JW Token. (Eric) (`deadline: 11th week`)
