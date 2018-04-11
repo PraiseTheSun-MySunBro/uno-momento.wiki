@@ -1,8 +1,8 @@
 ## User story
 * As a *student*, I want to see list of theses to easily candidate on them.
-* As a *student*, I want to add theses to offer them to the curators.
+* As a *student*, I want to offer theses to the curators.
 * As a *curator*, I want to see list of own theses to manage them.
-* As a *curator*, I want to add theses to offer them to the students.
+* As a *curator*, I want to offer theses to the students.
 
 ### Tasks
 * Creating a database, connecting it and filling with the test values. (Eric) (`deadline: 6th week`)
