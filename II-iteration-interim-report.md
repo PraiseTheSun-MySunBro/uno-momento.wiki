@@ -9,7 +9,7 @@
 ### Tasks
 * Integration of vue-auth and JW Token. (Eric) (`deadline: 11th week`)
 * User profile page. (Denis) (`deadline: 11th week`)
-* Back-end transition from JP` / Hibernate to jOOQ. (Eric) (`deadline: 11th week`)
+* Back-end transition from JP / Hibernate to jOOQ. (Eric) (`deadline: 11th week`)
 * Application entry point page (log in / registration). (Denis) (`deadline: 11th week`)
 * User workplace design and its functionality. (Oleg) (`deadline: 11th week`)
 * Multilanguage support (estonian / english). (Denis) (`deadline: 11th week`)
