@@ -5,7 +5,7 @@ Uncomfortable communication between students and teachers on declaring graduatio
 **An environment**, that automates the declaration of graduation theses. 
 **Students** will be able to see list of available theses, to familiarize themselves with the requirements and to apply for a suitable one.
 **Teachers** will be able to add new graduation theses, see candidations for their theses and pick a suitable student.
-**Both users** will be able to offer their own theses, manage (_edit/deactivate/unenroll_) and see them in workplace after actions done.
+**Both users** will be able to offer their own theses, manage (_edit_/_deactivate_/_unenroll_) and see them in workplace after actions done.
 
 ## Verification
 Were interviewed TUT **teachers** and **students** as well as students from other universities.
