@@ -1,1 +1,1 @@
-![](https://image.ibb.co/gqmPwJ/burndown2.png)
+![](https://pp.userapi.com/c623900/v623900119/12bfce/aqpzWWPVNiQ.jpg)
